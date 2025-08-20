@@ -1,0 +1,107 @@
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 250px;
+  background: #1f2937;
+  color: #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  transition: width 0.3s ease;
+  box-shadow: 2px 0 12px rgba(0,0,0,0.5);
+}
+.sidebar.collapsed { width: 80px; }
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+}
+.logo {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+.toggle-btn {
+  background: transparent;
+  border: none;
+  color: inherit;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+.nav-links {
+  flex-grow: 1;
+  margin-top: 1rem;
+}
+.nav-item {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  color: inherit;
+  text-decoration: none;
+  border-radius: 0.5rem;
+  transition: background 0.2s;
+}
+.nav-item .icon {
+  font-size: 1.4rem;
+  margin-right: 1rem;
+}
+.nav-item .label {
+  font-size: 1rem;
+}
+.nav-item:hover, .nav-item.active {
+  background: #374151;
+}
+.logout-btn {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  background: #b91c1c;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 0.5rem;
+  transition: background 0.2s;
+}
+.logout-btn .icon {
+  margin-right: 1rem;
+}
+.logout-btn:hover {
+  background: #dc2626;
+}
+/* Tooltip labels when collapsed */
+.sidebar.collapsed .nav-item .label,
+.sidebar.collapsed .logout-btn .label {
+  display: none;
+}
+
+/* Badge styling */
+.icon {
+  position: relative;
+}
+.badge {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background-color: #ef4444;
+  color: white;
+  border-radius: 50%;
+  font-size: 0.7rem;
+  min-width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+.badge-text {
+  background-color: #ef4444;
+  color: white;
+  border-radius: 12px;
+  font-size: 0.7rem;
+  padding: 2px 6px;
+  margin-left: 8px;
+  font-weight: bold;
+}

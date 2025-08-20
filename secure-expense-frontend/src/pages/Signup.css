@@ -1,0 +1,60 @@
+/* signup.css */
+
+.signup-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  background-color: var(--bg-dark);
+  background-image: radial-gradient(circle at bottom, rgba(255, 255, 255, 0.03) 0%, rgba(255, 255, 255, 0) 25%);
+  font-family: var(--font-main);
+}
+
+.signup-form {
+  background-color: var(--card-dark);
+  padding: 48px 36px;
+  border-radius: var(--radius);
+  border: 1px solid var(--input-border);
+  box-shadow: 0 10px 40px var(--shadow-color);
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+}
+
+.signup-form h2 {
+  margin-block-end: 32px;
+  color: var(--text-primary);
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.login-link {
+  margin-block-start: 24px;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.login-link span {
+  color: var(--accent);
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all var(--transition-speed-med) ease;
+}
+
+.login-link span:hover {
+  color: var(--accent-hover);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* --- Responsive Styles --- */
+@media (max-width: 480px) {
+  .signup-form {
+    padding: 32px 24px;
+  }
+  .signup-form h2 {
+    font-size: 1.75rem;
+  }
+}
